@@ -24,3 +24,7 @@ yarn-error.log*
 
 # build metadata
 build-info.json
+
+# leftclaw agent files
+PLAN.md
+ipfs-upload.config.json

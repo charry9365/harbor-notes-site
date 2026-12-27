@@ -26,10 +26,31 @@ export default function HomePage() {
 
       <section id="faq">
         <h2 className="section-title">FAQ</h2>
-        <div className="card">
-          <h3>Is there a free plan?</h3>
-          <p>Yes — the Solo plan is free and includes local export.</p>
-        </div>
+        <details className="faq-item">
+          <summary>Is there a free plan?</summary>
+          <div className="faq-body">Yes — the Solo plan is free forever and includes local export.</div>
+        </details>
+        <details className="faq-item">
+          <summary>How does billing work?</summary>
+          <div className="faq-body">
+            Team plans are billed monthly or annually. You are charged per seat at the start of each
+            billing period. Annual plans receive a 20% discount compared to monthly billing.
+          </div>
+        </details>
+        <details className="faq-item">
+          <summary>Can I export my data?</summary>
+          <div className="faq-body">
+            Yes. You can export all your notebooks as Markdown files or a single ZIP archive at any
+            time from Settings → Export. Your data is always yours.
+          </div>
+        </details>
+        <details className="faq-item">
+          <summary>How do I cancel my plan?</summary>
+          <div className="faq-body">
+            You can cancel at any time from Settings → Billing. Your account stays active until the
+            end of the current billing period, and you will not be charged again after that.
+          </div>
+        </details>
       </section>
 
       <SiteFooter />

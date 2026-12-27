@@ -1,4 +1,5 @@
 import Link from "next/link";
+import DarkModeToggle from "./DarkModeToggle";
 
 export default function SiteHeader() {
   return (
@@ -11,6 +12,7 @@ export default function SiteHeader() {
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
       </nav>
+      <DarkModeToggle />
     </header>
   );
 }
